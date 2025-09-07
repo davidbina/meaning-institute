@@ -1,0 +1,24 @@
+# Cursor Rules
+
+## Terminal
+- No echo unless debugging
+- Use `timeout 10s` or `&` for long commands  
+- Add `|| true` to continue on errors
+- Single-line commands only
+
+## File Organization
+- Always lowercase kebab-case: `my-file.md`
+- No spaces, underscores, or capitals in filenames
+
+## Multi-line Content
+- Use heredocs with EOF for multi-line files/scripts:
+```bash
+cat > file.txt << 'EOF'
+content here
+EOF
+```
+
+## Project-Specific: Meaning Institute
+- Research documents in docs/
+- Keep strategic planning separate
+- Follow academic citation standards where applicable

@@ -1,0 +1,23 @@
+---
+description: Layer 6 – Resources & Frameworks
+globs: docs/06-resources/**
+alwaysApply: false
+---
+
+# PURPOSE
+Maintain frameworks, assessments, and tools for meaning creation and education.
+
+# FORMAT
+- Markdown with clear sections for frameworks and assessments
+- Include metadata: purpose, usage, dependencies
+- Version and date all resources
+
+# UPDATE PROTOCOL
+1. Open the resource document
+2. Propose updates as a diff
+3. Wait for: Apply change
+4. Update changelog with date and changes
+
+# REFERENCES
+@docs/01-foundation/
+@docs/02-strategy/
